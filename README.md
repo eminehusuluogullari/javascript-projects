@@ -1,0 +1,12 @@
+"# JavaScript Projects" 
+"Bu depo temel JavaScript ‡alŸmalarm, fonksiyon ”rneklerini ve mini JS projelerini i‡erir." 
+"™§renme srecimde yazd§m tm JS kodlar bu depoda dzenli Ÿekilde toplanmŸtr." 
+ 
+"## ˜‡erik" 
+"- De§iŸkenler, veri tipleri" 
+"- KoŸul yaplar" 
+"- D”ngler" 
+"- Fonksiyonlar" 
+"- Diziler ve nesneler" 
+"- DOM maniplasyonu" 
+"- Mini JS projeleri" 

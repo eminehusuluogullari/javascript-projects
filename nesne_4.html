@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <script>
+        var marka = ['opel', 'toyota', 'Mazda'];
+        var model = ['corsa', 'yaris', 'cx-3'];
+        var yil = ['2015', '2012', '1452'];
+
+        console.log(marka[0] + ' ' + model[0] + ' ' + yil[0]);
+
+        var opel = ['opel', 'corsa', '2015'];
+        console.log(opel); // diziyi yazdırıyoruz 
+
+        // Şimdi dizi yerine bir nesne tanımlayalım
+
+        // Nesneyi 2 şekilde tanımlama yolu var
+
+        // 1. Yol: `new Object()` kullanımı
+        var toyota = new Object(); // Nesne oluşturuldu
+        toyota.marka = 'toyota3';
+        toyota.model = 'xhg';
+        toyota.yil = '2016';
+
+        // 2. Yol: Nesne literali kullanımı
+        var opel = {
+            marka: 'opel',
+            model: 'corsa',
+            yil: '2015'
+        };
+
+        console.log(opel); // Böyle tüm bilgiler gelir
+        console.log(opel.marka); // Böyle sadece "marka" bilgisi gelir
+        console.log(opel['model']); // Alternatif olarak özellik böyle de alınabilir
+
+        // Şimdi iki nesneyi birleştirelim
+        var arabalar = [
+            { 
+                marka: 'opel',
+                model: 'corsa',
+                yil: '2015'
+            },
+            {
+                marka: 'toyota3',
+                model: 'xhg',
+                yil: '2016'
+            }
+        ];
+
+        console.log(arabalar[1].marka); // İkinci nesnenin markasını yazdırır
+
+        // tum ozllıklerı yazdıırıken
+        for ( var i=0; i<arabalar.length;i++)
+        {
+            console.log(arabalar[i]);
+        }
+    </script>
+    
+</body>
+</html>

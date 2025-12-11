@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        var k_username="guest";
+        var k_password="123";
+        var loggedin=false; // sıfre dogru olana kadar gırıs yapsın dıye
+
+        while(loggedin==false) //bulunamadıysa gır
+        {
+            var username=prompt("kullanici adi:")
+            var password=prompt("parola:")
+
+            if((k_password==password) && (k_username==username))
+            {
+                console.log("giris yapıldı");
+                loggedin=true; //yoksa donguden cıkamayı
+
+            }
+            else
+            {
+                console.log("hataki kullanici adi veya parola")
+            }
+        }
+
+    </script>
+
+
+</body>
+</html>
